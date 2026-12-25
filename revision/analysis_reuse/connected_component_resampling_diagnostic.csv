@@ -1,0 +1,5 @@
+﻿window,target,mean,ci_low_diagnostic_only,ci_high_diagnostic_only,width_diagnostic_only,inferential_use,reason
+Early,H,-37.6552026713,-40.0804016889,-17.1375565629,22.942845126,False,Very few highly unequal connected components within each year; numerical resampling cannot establish reliable nominal coverage.
+Early,LE,40.5690118251,33.9763286526,48.1123478518,14.1360191992,False,Very few highly unequal connected components within each year; numerical resampling cannot establish reliable nominal coverage.
+Delayed,H,-18.2139809426,-20.3995908014,-6.29606397435,14.103526827,False,Very few highly unequal connected components within each year; numerical resampling cannot establish reliable nominal coverage.
+Delayed,LE,14.63057248,8.18054465895,15.5507984318,7.37025377287,False,Very few highly unequal connected components within each year; numerical resampling cannot establish reliable nominal coverage.

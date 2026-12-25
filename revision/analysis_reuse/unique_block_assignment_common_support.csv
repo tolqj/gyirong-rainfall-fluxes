@@ -1,0 +1,9 @@
+﻿window,reference_scheme,target,n_events,n_case_hours,n_references,n_links,events_lost,hours_lost,n_blocks,mean,ci_low,ci_high,width
+Early,Original references / common support,H,28,235,835,1175,20,242,20,-37.7230006656,-46.5535654937,-26.7412575923,19.8123079014
+Early,Original references / common support,LE,28,235,835,1175,20,242,20,39.7946509103,31.240363581,49.9467988606,18.7064352796
+Early,Unique-block references / common support,H,28,235,764,983,20,242,20,-36.9422055442,-46.2415582347,-24.5946670612,21.6468911735
+Early,Unique-block references / common support,LE,28,235,764,983,20,242,20,39.3470201961,31.0573988342,49.0532949391,17.9958961049
+Delayed,Original references / common support,H,29,384,928,1920,14,299,21,-13.9778885523,-21.1326859277,-7.80013679883,13.3325491288
+Delayed,Original references / common support,LE,29,384,928,1920,14,299,21,15.2008177096,11.7505555787,18.7987621203,7.04820654159
+Delayed,Unique-block references / common support,H,29,384,869,1596,14,299,21,-16.1551909093,-22.9264178179,-9.97013849518,12.9562793227
+Delayed,Unique-block references / common support,LE,29,384,869,1596,14,299,21,15.3930896489,12.4627331774,17.9895629989,5.52682982142

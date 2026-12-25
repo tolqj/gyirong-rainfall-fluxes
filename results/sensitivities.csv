@@ -1,0 +1,45 @@
+﻿scenario,rain_threshold,gap_h,qc_max,complete72,window,variable,n_events,n_years,n_blocks,mean,ci_low,ci_high
+Primary,1,24,3,False,early,anomaly_H,48,3,26,-37.6552027,-43.4577487,-30.717858
+Primary,1,24,3,False,early,anomaly_LE,48,3,26,40.5690118,33.764589,48.2464493
+Primary,1,24,3,False,delayed,anomaly_H,43,3,26,-18.2139809,-23.6038423,-11.5147114
+Primary,1,24,3,False,delayed,anomaly_LE,43,3,26,14.6305725,10.4918316,19.2737307
+Rain >= 0.5 mm,0.5,24,3,False,early,anomaly_H,63,3,28,-34.245378,-39.7153405,-28.8580442
+Rain >= 0.5 mm,0.5,24,3,False,early,anomaly_LE,63,3,28,36.7736975,30.3517423,43.8029195
+Rain >= 0.5 mm,0.5,24,3,False,delayed,anomaly_H,54,3,28,-14.8682268,-19.7845704,-8.22164406
+Rain >= 0.5 mm,0.5,24,3,False,delayed,anomaly_LE,54,3,28,12.6030586,8.62743662,16.9891409
+Rain >= 2 mm,2,24,3,False,early,anomaly_H,37,3,22,-43.8651839,-50.8921021,-37.6094264
+Rain >= 2 mm,2,24,3,False,early,anomaly_LE,37,3,22,43.035437,36.046849,51.2670586
+Rain >= 2 mm,2,24,3,False,delayed,anomaly_H,33,3,22,-19.2911728,-24.4903524,-13.9511994
+Rain >= 2 mm,2,24,3,False,delayed,anomaly_LE,33,3,22,18.2605972,13.5710086,22.6553496
+Dry gap 12 h,1,12,3,False,early,anomaly_H,66,3,25,-43.4402251,-49.1123035,-36.6564122
+Dry gap 12 h,1,12,3,False,early,anomaly_LE,66,3,25,40.7703583,35.4418188,46.9927864
+Dry gap 12 h,1,12,3,False,delayed,anomaly_H,34,3,24,-18.703136,-25.0116495,-11.3966928
+Dry gap 12 h,1,12,3,False,delayed,anomaly_LE,34,3,24,14.1449305,10.2092713,18.3363577
+Dry gap 48 h,1,48,3,False,early,anomaly_H,35,3,26,-37.474697,-44.4859379,-29.6265527
+Dry gap 48 h,1,48,3,False,early,anomaly_LE,35,3,26,41.0269829,33.6684619,48.3725193
+Dry gap 48 h,1,48,3,False,delayed,anomaly_H,35,3,26,-16.442602,-22.5414692,-10.1543807
+Dry gap 48 h,1,48,3,False,delayed,anomaly_LE,35,3,26,14.5370521,11.0583115,18.4608189
+QC 1-6,1,24,6,False,early,anomaly_H,48,3,26,-35.228097,-40.9928755,-28.6910948
+QC 1-6,1,24,6,False,early,anomaly_LE,48,3,26,38.5069486,31.5696507,45.3358817
+QC 1-6,1,24,6,False,delayed,anomaly_H,43,3,26,-17.4715999,-22.6887261,-10.9883392
+QC 1-6,1,24,6,False,delayed,anomaly_LE,43,3,26,14.6932046,10.6635794,18.5142538
+Complete dry 72 h,1,24,3,True,early,anomaly_H,25,3,21,-37.037811,-46.8638884,-27.2050685
+Complete dry 72 h,1,24,3,True,early,anomaly_LE,25,3,21,45.8339326,35.9368115,53.54664
+Complete dry 72 h,1,24,3,True,delayed,anomaly_H,25,3,21,-12.9900088,-20.014112,-7.53435611
+Complete dry 72 h,1,24,3,True,delayed,anomaly_LE,25,3,21,16.067823,11.1347138,20.2660696
+Day Rsd >= 20,1,24,3,False,early,anomaly_H,48,3,26,-38.9793414,-44.8031232,-32.3519852
+Day Rsd >= 20,1,24,3,False,early,anomaly_LE,48,3,26,41.8256214,34.9061819,49.9885677
+Day Rsd >= 20,1,24,3,False,delayed,anomaly_H,42,3,26,-19.6642062,-25.0487977,-13.1044404
+Day Rsd >= 20,1,24,3,False,delayed,anomaly_LE,42,3,26,15.0122556,10.6652515,19.4650041
+Omit 2023,1,24,3,False,early,anomaly_H,35,2,19,-36.5560233,-43.3332429,-29.5400985
+Omit 2023,1,24,3,False,early,anomaly_LE,35,2,19,38.8317202,31.2680161,48.0795984
+Omit 2023,1,24,3,False,delayed,anomaly_H,32,2,19,-13.6379495,-19.3788153,-7.95169794
+Omit 2023,1,24,3,False,delayed,anomaly_LE,32,2,19,16.2657024,10.8009995,22.0258114
+Omit 2024,1,24,3,False,early,anomaly_H,30,2,16,-35.8386606,-44.2884604,-25.2677407
+Omit 2024,1,24,3,False,early,anomaly_LE,30,2,16,45.4215267,38.4905668,53.0169775
+Omit 2024,1,24,3,False,delayed,anomaly_H,26,2,16,-18.1478942,-25.4518685,-8.72831295
+Omit 2024,1,24,3,False,delayed,anomaly_LE,26,2,16,14.0825644,10.5531989,17.9649133
+Omit 2025,1,24,3,False,early,anomaly_H,31,2,17,-40.6541556,-47.6924998,-32.3683346
+Omit 2025,1,24,3,False,early,anomaly_LE,31,2,17,37.834488,27.9670589,49.0327601
+Omit 2025,1,24,3,False,delayed,anomaly_H,28,2,17,-23.5050974,-30.9654746,-14.6957782
+Omit 2025,1,24,3,False,delayed,anomaly_LE,28,2,17,13.2707172,7.43161819,19.3952924

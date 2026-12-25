@@ -1,0 +1,173 @@
+{
+  "title": "Precipitation events and delayed surface heat-flux responses at Gyirong",
+  "version": "1.0",
+  "created_at": "2026-11-09T17:36:19.576973+08:00",
+  "status": "frozen before event-effect estimation; data availability was examined beforehand",
+  "source_path": "data/source_hourly_research_table.csv.gz",
+  "source_sha256": "45b081541189a5a8a999b6f5ccd518f201a0eba22a168b1c6fffcbb738569710",
+  "seed": 20261109,
+  "station": {
+    "latitude": 28.86,
+    "longitude": 85.29,
+    "elevation_m": 4140,
+    "timezone": "UTC+08:00"
+  },
+  "main_years": [
+    2023,
+    2024,
+    2025
+  ],
+  "supplement_years": [
+    2026
+  ],
+  "event_months": [
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "event_definition": {
+    "positive_hour": "finite Precip > 0 mm",
+    "independent_dry_gap_h": 24,
+    "minimum_event_rain_mm": 1.0,
+    "event_requires_complete_precipitation": true,
+    "antecedent_dry_gap_requires_all_observed_zeros": true,
+    "zero_time": "timestamp of last positive hourly precipitation sample; label position uncertainty acknowledged",
+    "response_h": [
+      1,
+      72
+    ],
+    "response_censoring": "next positive precipitation or first missing precipitation, whichever occurs first",
+    "minimum_antecedent_swc_observations": 12,
+    "antecedent_swc_window": "24 timestamps before event START",
+    "daylight": "astronomical solar elevation > 0 degrees at hourly timestamp, NOAA analytical approximation",
+    "minimum_matched_hours_per_event_window": 3,
+    "main_windows": {
+      "early": [
+        1,
+        24
+      ],
+      "delayed": [
+        25,
+        72
+      ]
+    },
+    "descriptive_windows": {
+      "late1": [
+        25,
+        48
+      ],
+      "late2": [
+        49,
+        72
+      ]
+    },
+    "primary_contrast": "event-equal mean LE difference from calendar dry references at 25-72 h"
+  },
+  "quality": {
+    "main_H_LE_flags": [
+      1,
+      2,
+      3
+    ],
+    "sensitivity_flags": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "other_variables": "finite and source QC = 0, already applied in supplied research table; rechecked",
+    "precipitation": "finite and nonnegative; no independent QC flag supplied",
+    "labels": "no target imputation",
+    "negative_fluxes": "retained"
+  },
+  "references": {
+    "same_year": true,
+    "maximum_day_difference": 30,
+    "same_local_hour": true,
+    "dry_requirement": "all preceding 72 h and current hour observed with P = 0",
+    "maximum_neighbors": 5,
+    "minimum_neighbors": 3,
+    "ranking": "absolute day difference; earlier timestamp breaks ties",
+    "primary_match": "calendar and dry history only; weather imbalance explicitly diagnosed",
+    "weather_adjustment": "additional cross-year dry-reference additive spline ridge model"
+  },
+  "inference": {
+    "event_weighting": "equal events after averaging eligible matched hours in each window",
+    "primary_bootstrap": "resample 14-day event-end calendar blocks within each year; preserve original year event weights",
+    "bootstrap_replicates": 2000,
+    "interval": "pointwise percentile 95 percent",
+    "limitations": "conditional on selected observed events and fitted/selected references; reference-estimation uncertainty not fully propagated",
+    "annual_validation": "leave one main year out, retrospective; 2025 and 2026 have been inspected in prior work",
+    "curves": "6-hour bins, each event contributes at most one value per bin; changing event support reported"
+  },
+  "model": {
+    "method": "additive cubic regression spline ridge implemented with numpy",
+    "basis": "standardized x, x^2, x^3 and positive-part cubic hinges at training 25/50/75 percentiles",
+    "ridge_alpha": 10.0,
+    "intercept_unpenalized": true,
+    "basis_scaling": "training means and standard deviations",
+    "feature_scaling": "training mean and standard deviation; no test-target information",
+    "models": {
+      "Weather": [
+        "Rn",
+        "VPD",
+        "Ta_2m",
+        "WS_10m",
+        "solar_elevation",
+        "doy_sin",
+        "doy_cos"
+      ],
+      "State": [
+        "Weather features",
+        "VWC_0.1m",
+        "soilT_0.1m"
+      ],
+      "Memory": [
+        "State features",
+        "swc_past24",
+        "swc_past72",
+        "rain_past72"
+      ]
+    },
+    "training_population": "observed daylight warm-season hours of other main years, paired H/LE and shared complete feature mask",
+    "evaluation": "same held-out paired observation mask for all models; not future forecasting",
+    "dry_background": "Weather basis fitted to dry-reference hours from other years only"
+  },
+  "sensitivity": {
+    "rain_mm": [
+      0.5,
+      1.0,
+      2.0
+    ],
+    "dry_gap_h": [
+      12,
+      24,
+      48
+    ],
+    "QC": [
+      3,
+      6
+    ],
+    "complete72": [
+      false,
+      true
+    ],
+    "daylight": [
+      "solar>0",
+      "Rsd>=20"
+    ],
+    "moisture_groups": "median antecedent SWC across physically eligible main-period events, defined before effect estimation"
+  },
+  "nonclaims": [
+    "no causal mediation identification",
+    "no forced energy closure",
+    "no complete event energy integrals",
+    "no snow/frozen-soil attribution",
+    "no regional extrapolation from one site",
+    "no independent unseen test claim"
+  ]
+}

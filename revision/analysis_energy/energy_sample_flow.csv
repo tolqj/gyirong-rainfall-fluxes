@@ -1,0 +1,5 @@
+﻿mask,window,original_supported_events,original_supported_times,all_matched_times,case_energy_missing_matched,reference_condition_fail_among_case_complete,energy_complete_times_before_event_threshold,supported_energy_events,supported_energy_times,supported_energy_links,unique_reference_times,event_counts_by_year,aux_plate_QC0_times
+strict,early,48,477,477,4,81,392,42,390,1927,865,"{""2023"": 13, ""2024"": 12, ""2025"": 17}",390
+strict,delayed,43,683,683,34,94,555,37,550,2726,936,"{""2023"": 11, ""2024"": 11, ""2025"": 15}",550
+min3,early,48,477,477,4,4,469,48,469,2211,934,"{""2023"": 13, ""2024"": 18, ""2025"": 17}",469
+min3,delayed,43,683,683,34,5,644,42,644,3077,1009,"{""2023"": 11, ""2024"": 16, ""2025"": 15}",644

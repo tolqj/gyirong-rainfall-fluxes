@@ -1,0 +1,28 @@
+{
+  "status": "Post-review supplementary analysis; fixed before new estimates; does not alter original protocol",
+  "created": "2026-12-17T20:58:22.472127",
+  "source_sha256": "45b081541189a5a8a999b6f5ccd518f201a0eba22a168b1c6fffcbb738569710",
+  "seed": 20261217,
+  "bootstrap_replicates": 2000,
+  "main_years": [
+    2023,
+    2024,
+    2025
+  ],
+  "historical_exploratory_years": [
+    2021,
+    2022
+  ],
+  "supplement_year": 2026,
+  "event_rules": "Original May-Sep start/end, total>=1mm, >=24 observed zero-rain separation; pre-onset24 SWC >=12 valid; after last rain follow1-72h until next positive/missing P; solar elevation>0",
+  "matching": "Same year/BJT hour/+-30days; current+previous72h observed zero P; paired HLE flags1-3; nearest3-5 dates; ties earlier date; no rematching for energy",
+  "energy": "R_EB=(Rsd-Rsu+Rld-Rlu)-G-H-LE, W m-2; finite G, no direct G QC flag; radiation each QC0; G includes SG according to matched manufacturer definition; no extra SG",
+  "energy_masks": [
+    "all_original_references_complete",
+    "at_least3_complete_original_references"
+  ],
+  "energy_support": "Case and retained references complete for all energy terms; recompute every term on common references; event-window >=3 case timestamps",
+  "weighting": "Same original supported events/timestamps. Equal events versus pooled matched case timestamps, not reference links.",
+  "bootstrap": "Year-stratified blocks floor(event-end dayofyear/14); paired block draws; original yearly event shares fixed for event-equal, original yearly timestamp shares fixed for timestamp-weighted. 95% percentile; omit CI below5events or3blocks.",
+  "limitations": "Conditional on observed selected events and fixed references. Does not fully propagate reference reuse, nearby reference correlation or selection uncertainty. Hourly samples of30min fluxes, not integrated energy; historical comparisons exploratory, not independent validation."
+}

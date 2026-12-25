@@ -1,0 +1,9 @@
+﻿window,dimension,groups_2023,groups_2024,groups_2025,groups_total,largest_total_weight
+Early,Event block,7,10,9,26,0.0625
+Early,Reference timestamp,268,309,395,972,0.00372685185185
+Early,Block x timestamp,395,598,577,1570,0.00213068181818
+Early,Reference day,53,54,53,160,0.0312512140637
+Delayed,Event block,7,10,9,26,0.0697674418605
+Delayed,Reference timestamp,281,317,446,1044,0.00441601142516
+Delayed,Block x timestamp,424,597,646,1667,0.00194089875852
+Delayed,Reference day,53,54,55,162,0.032951035093

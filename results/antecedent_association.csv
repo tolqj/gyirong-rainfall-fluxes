@@ -1,0 +1,9 @@
+﻿window,variable,n_events,coefficient_per_0.01_swc,ci_low,ci_high,bootstrap_valid,adjustment
+early,anomaly_H,48,0.568112233,-1.32583664,1.88664836,2000,log1p rain and year indicators
+early,anomaly_LE,48,-0.00333547645,-2.73200597,1.65554856,2000,log1p rain and year indicators
+early,residual_H,48,-0.170969839,-2.49272852,1.35349316,2000,log1p rain and year indicators
+early,residual_LE,48,1.46938491,-0.507167031,3.13727842,2000,log1p rain and year indicators
+delayed,anomaly_H,43,-1.59003588,-3.19491222,-0.232789341,2000,log1p rain and year indicators
+delayed,anomaly_LE,43,1.09792918,-0.359318531,2.43075178,2000,log1p rain and year indicators
+delayed,residual_H,42,-2.14658511,-3.66759298,-0.854961576,2000,log1p rain and year indicators
+delayed,residual_LE,42,2.7149984,0.171975891,5.25875323,2000,log1p rain and year indicators

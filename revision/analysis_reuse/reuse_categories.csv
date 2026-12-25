@@ -1,0 +1,49 @@
+﻿scope,category,n,denominator,percent
+All matched,single_use,181,1154,15.6845753899
+All matched,within_one_event,235,1154,20.3639514731
+All matched,multiple_events_one_block,191,1154,16.5511265165
+All matched,multiple_events_cross_block,547,1154,47.4003466205
+All matched 2023,single_use,78,328,23.7804878049
+All matched 2023,within_one_event,74,328,22.5609756098
+All matched 2023,multiple_events_one_block,44,328,13.4146341463
+All matched 2023,multiple_events_cross_block,132,328,40.243902439
+All matched 2024,single_use,61,359,16.991643454
+All matched 2024,within_one_event,46,359,12.8133704735
+All matched 2024,multiple_events_one_block,30,359,8.356545961
+All matched 2024,multiple_events_cross_block,222,359,61.8384401114
+All matched 2025,single_use,42,467,8.99357601713
+All matched 2025,within_one_event,115,467,24.625267666
+All matched 2025,multiple_events_one_block,117,467,25.0535331906
+All matched 2025,multiple_events_cross_block,193,467,41.3276231263
+Early supported,single_use,353,972,36.316872428
+Early supported,within_one_event,0,972,0
+Early supported,multiple_events_one_block,167,972,17.1810699588
+Early supported,multiple_events_cross_block,452,972,46.5020576132
+Early supported 2023,single_use,130,268,48.5074626866
+Early supported 2023,within_one_event,0,268,0
+Early supported 2023,multiple_events_one_block,38,268,14.1791044776
+Early supported 2023,multiple_events_cross_block,100,268,37.3134328358
+Early supported 2024,single_use,92,309,29.7734627832
+Early supported 2024,within_one_event,0,309,0
+Early supported 2024,multiple_events_one_block,25,309,8.09061488673
+Early supported 2024,multiple_events_cross_block,192,309,62.1359223301
+Early supported 2025,single_use,131,395,33.164556962
+Early supported 2025,within_one_event,0,395,0
+Early supported 2025,multiple_events_one_block,104,395,26.3291139241
+Early supported 2025,multiple_events_cross_block,160,395,40.5063291139
+Delayed supported,single_use,190,1044,18.1992337165
+Delayed supported,within_one_event,272,1044,26.0536398467
+Delayed supported,multiple_events_one_block,112,1044,10.7279693487
+Delayed supported,multiple_events_cross_block,470,1044,45.0191570881
+Delayed supported 2023,single_use,76,281,27.0462633452
+Delayed supported 2023,within_one_event,83,281,29.537366548
+Delayed supported 2023,multiple_events_one_block,8,281,2.84697508897
+Delayed supported 2023,multiple_events_cross_block,114,281,40.5693950178
+Delayed supported 2024,single_use,50,317,15.7728706625
+Delayed supported 2024,within_one_event,63,317,19.8738170347
+Delayed supported 2024,multiple_events_one_block,11,317,3.47003154574
+Delayed supported 2024,multiple_events_cross_block,193,317,60.8832807571
+Delayed supported 2025,single_use,64,446,14.3497757848
+Delayed supported 2025,within_one_event,126,446,28.2511210762
+Delayed supported 2025,multiple_events_one_block,93,446,20.8520179372
+Delayed supported 2025,multiple_events_cross_block,163,446,36.5470852018
